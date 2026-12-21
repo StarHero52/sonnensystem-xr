@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Mars - Equirectangular Textur</title>
+  <!-- Rostroter Hintergrund -->
+  <rect width="1024" height="512" fill="#C85E3B"/>
+
+  <!-- Dunkle Basalt-Ebenen (Low-Poly-Stil von erde.svg) -->
+  <g id="ebenen" fill="#953E26" stroke="#DC7D54" stroke-width="6" stroke-linejoin="round">
+    <polygon points="86,126 208,104 272,152 236,200 138,192 78,160"/>
+    <polygon points="536,142 640,120 710,174 672,248 604,230 562,266 512,220"/>
+    <polygon points="780,272 892,252 968,318 912,376 804,358"/>
+    <polygon points="284,330 418,314 458,374 362,416 264,388"/>
+  </g>
+
+  <!-- Valles Marineris (stilisierte Aequatorschlucht) -->
+  <g id="valles-marineris">
+    <polygon points="274,260 346,244 416,254 456,268 410,278 342,268 282,274" fill="#6E2817" stroke="#E38E63" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Olympus Mons (stilisierter Schildvulkan, frei platziert) -->
+  <g id="olympus-mons">
+    <ellipse cx="174" cy="252" rx="44" ry="33" fill="#AE4D2E" stroke="#DC7D54" stroke-width="5"/>
+    <ellipse cx="174" cy="252" rx="26" ry="19" fill="#CE6A44" stroke="#E89A6E" stroke-width="3"/>
+    <ellipse cx="174" cy="252" rx="9" ry="7" fill="#7D321D"/>
+  </g>
+
+  <!-- Krater (im Stil von mond.svg, horizontal nahtlos) -->
+  <g id="krater">
+    <ellipse cx="168.0" cy="348.0" rx="36.0" ry="29.0" fill="#883721" stroke="#E38C60" stroke-width="8.0"/>
+    <ellipse cx="528.0" cy="358.0" rx="44.0" ry="35.0" fill="#883721" stroke="#E38C60" stroke-width="9.0"/>
+    <ellipse cx="758.0" cy="172.0" rx="34.0" ry="28.0" fill="#883721" stroke="#E38C60" stroke-width="7.0"/>
+    <ellipse cx="932.0" cy="164.0" rx="36.0" ry="26.0" fill="#883721" stroke="#E38C60" stroke-width="8.0"/>
+    <ellipse cx="418.0" cy="132.0" rx="28.0" ry="22.0" fill="#883721" stroke="#E38C60" stroke-width="7.0"/>
+    <ellipse cx="676.0" cy="382.0" rx="32.0" ry="22.0" fill="#883721" stroke="#E38C60" stroke-width="7.0"/>
+    <ellipse cx="996.0" cy="240.0" rx="26.0" ry="24.0" fill="#883721" stroke="#E38C60" stroke-width="7.0"/>
+    <ellipse cx="-28.0" cy="240.0" rx="26.0" ry="24.0" fill="#883721" stroke="#E38C60" stroke-width="7.0"/>
+    <ellipse cx="48.0" cy="260.0" rx="19.0" ry="18.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+    <ellipse cx="342.0" cy="184.0" rx="21.0" ry="20.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+    <ellipse cx="832.0" cy="408.0" rx="26.0" ry="18.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+    <ellipse cx="584.0" cy="98.0" rx="23.0" ry="15.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+    <ellipse cx="118.0" cy="92.0" rx="24.0" ry="16.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+    <ellipse cx="622.0" cy="318.0" rx="18.0" ry="17.0" fill="#883721" stroke="#E38C60" stroke-width="5.0"/>
+    <ellipse cx="494.0" cy="278.0" rx="20.0" ry="19.0" fill="#883721" stroke="#E38C60" stroke-width="6.0"/>
+  </g>
+
+  <!-- Polarkappen (horizontal nahtlos) -->
+  <g id="polarkappen" fill="#F4ECE8">
+    <polygon points="0,0 1024,0 1024,38 900,34 760,48 610,32 450,50 285,34 140,52 0,38"/>
+    <polygon points="0,512 1024,512 1024,474 925,470 805,454 640,476 470,458 310,478 150,456 0,474"/>
+  </g>
+</svg>

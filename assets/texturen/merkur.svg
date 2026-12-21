@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <title>Merkur - Equirectangular Textur</title>
+  <!-- Hintergrund -->
+  <rect width="1024" height="512" fill="#9D958E"/>
+
+  <!-- Flache Ebenen / Maria (Low-Poly-Stil von erde.svg) -->
+  <g id="ebenen" fill="#8B827A" stroke="#ACA49C" stroke-width="5" stroke-linejoin="round">
+    <polygon points="86,108 262,92 316,166 268,240 118,232 68,172"/>
+    <polygon points="500,146 684,128 736,212 674,294 524,286 470,224"/>
+    <polygon points="768,274 936,260 984,336 924,408 788,396 736,338"/>
+    <polygon points="196,304 392,286 434,362 366,422 210,408 170,356"/>
+  </g>
+
+  <!-- Krater (im Stil von mond.svg, horizontal nahtlos) -->
+  <g id="krater">
+    <ellipse cx="188.0" cy="168.0" rx="48.0" ry="40.0" fill="#746B64" stroke="#C6BDB4" stroke-width="9.0"/>
+    <ellipse cx="602.0" cy="212.0" rx="54.0" ry="47.0" fill="#746B64" stroke="#C6BDB4" stroke-width="10.0"/>
+    <ellipse cx="858.0" cy="334.0" rx="48.0" ry="40.0" fill="#746B64" stroke="#C6BDB4" stroke-width="9.0"/>
+    <ellipse cx="302.0" cy="354.0" rx="50.0" ry="38.0" fill="#746B64" stroke="#C6BDB4" stroke-width="9.0"/>
+    <ellipse cx="402.0" cy="126.0" rx="38.0" ry="28.0" fill="#746B64" stroke="#C6BDB4" stroke-width="8.0"/>
+    <ellipse cx="790.0" cy="124.0" rx="36.0" ry="27.0" fill="#746B64" stroke="#C6BDB4" stroke-width="8.0"/>
+    <ellipse cx="958.0" cy="198.0" rx="36.0" ry="33.0" fill="#746B64" stroke="#C6BDB4" stroke-width="8.0"/>
+    <ellipse cx="82.0" cy="298.0" rx="34.0" ry="31.0" fill="#746B64" stroke="#C6BDB4" stroke-width="8.0"/>
+    <ellipse cx="478.0" cy="336.0" rx="26.0" ry="24.0" fill="#746B64" stroke="#C6BDB4" stroke-width="7.0"/>
+    <ellipse cx="668.0" cy="378.0" rx="38.0" ry="27.0" fill="#746B64" stroke="#C6BDB4" stroke-width="8.0"/>
+    <ellipse cx="128.0" cy="404.0" rx="30.0" ry="21.0" fill="#746B64" stroke="#C6BDB4" stroke-width="7.0"/>
+    <ellipse cx="352.0" cy="212.0" rx="18.0" ry="17.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="442.0" cy="220.0" rx="15.0" ry="14.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="548.0" cy="382.0" rx="19.0" ry="15.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="724.0" cy="294.0" rx="16.0" ry="15.0" fill="#746B64" stroke="#C6BDB4" stroke-width="5.0"/>
+    <ellipse cx="900.0" cy="128.0" rx="22.0" ry="17.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="506.0" cy="96.0" rx="21.0" ry="14.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="652.0" cy="92.0" rx="22.0" ry="15.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="306.0" cy="92.0" rx="20.0" ry="13.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="768.0" cy="424.0" rx="18.0" ry="13.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="438.0" cy="412.0" rx="17.0" ry="13.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="842.0" cy="216.0" rx="20.0" ry="19.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <ellipse cx="138.0" cy="266.0" rx="15.0" ry="14.0" fill="#746B64" stroke="#C6BDB4" stroke-width="5.0"/>
+    <ellipse cx="996.0" cy="118.0" rx="18.0" ry="13.0" fill="#746B64" stroke="#C6BDB4" stroke-width="6.0"/>
+    <!-- Dezente Zentralberge in zwei grossen Kratern -->
+    <ellipse cx="602.0" cy="212.0" rx="12.0" ry="10.0" fill="#8B827A"/>
+    <ellipse cx="188.0" cy="168.0" rx="10.0" ry="8.0" fill="#8B827A"/>
+  </g>
+
+  <!-- Polarzonen (weicher Abschluss gegen Pol-Verzerrung) -->
+  <g id="pole" fill="#898078">
+    <polygon points="0,0 1024,0 1024,42 900,46 770,32 620,48 490,34 340,50 210,36 96,52 0,42"/>
+    <polygon points="0,512 1024,512 1024,470 930,458 800,474 660,462 520,478 380,460 240,476 110,458 0,470"/>
+  </g>
+</svg>
