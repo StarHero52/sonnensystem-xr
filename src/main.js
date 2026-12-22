@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { VRButton } from "three/addons/webxr/VRButton.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { gruppe as sonnensystem, aktualisiere } from "./cg/sonnensystem.js";
+import { richteControllerEin } from "./ui/eingabe.js";
 
 const szene = new THREE.Scene();
 
@@ -25,6 +26,7 @@ document.body.appendChild(VRButton.createButton(renderer));
 sonnensystem.scale.setScalar(0.1);
 sonnensystem.position.set(0, 1.4, -2);
 szene.add(sonnensystem);
+const controller = richteControllerEin(szene, renderer);
 
 // kamera am rechner: gleicher blick wie in cg. in vr übernimmt das headset
 kamera.position.set(0, 6, 11.5).add(sonnensystem.position);
